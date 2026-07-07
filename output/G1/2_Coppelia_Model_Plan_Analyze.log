@@ -1,0 +1,222 @@
+[2026-07-06 07:46:41,517] [INFO] ====================================
+[2026-07-06 07:46:41,517] [INFO] GEOM ANALYSIS
+[2026-07-06 07:46:41,517] [INFO] ====================================
+[2026-07-06 07:46:41,517] [INFO] Total geoms: 103
+[2026-07-06 07:46:41,517] [INFO] Mesh geoms: 89
+[2026-07-06 07:46:41,517] [INFO] Primitive geoms: 14
+[2026-07-06 07:46:41,517] [INFO] 
+[2026-07-06 07:46:41,517] [INFO] Geom types: {'mesh': 89, 'implicit': 8, 'cylinder': 4, 'box': 2}
+[2026-07-06 07:46:41,517] [INFO] Groups: {'1': 50, 'None': 53}
+[2026-07-06 07:46:41,517] [INFO] Contype: {'0': 50, 'None': 53}
+[2026-07-06 07:46:41,517] [INFO] Conaffinity: {'0': 50, 'None': 53}
+[2026-07-06 07:46:41,517] [INFO] 
+[2026-07-06 07:46:41,517] [INFO] TYPE × GROUP
+[2026-07-06 07:46:41,517] [INFO] mesh: {'1': 50, 'None': 39}
+[2026-07-06 07:46:41,517] [INFO] implicit: {'None': 8}
+[2026-07-06 07:46:41,517] [INFO] cylinder: {'None': 4}
+[2026-07-06 07:46:41,517] [INFO] box: {'None': 2}
+[2026-07-06 07:46:41,517] [INFO] 
+[2026-07-06 07:46:41,517] [INFO] TYPE × CONTYPE
+[2026-07-06 07:46:41,517] [INFO] mesh: {'0': 50, 'None': 39}
+[2026-07-06 07:46:41,517] [INFO] implicit: {'None': 8}
+[2026-07-06 07:46:41,517] [INFO] cylinder: {'None': 4}
+[2026-07-06 07:46:41,517] [INFO] box: {'None': 2}
+[2026-07-06 07:46:41,517] [INFO] 
+[2026-07-06 07:46:41,517] [INFO] TYPE × CONAFFINITY
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] BODY GEOM DETAILS
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] pelvis
+[2026-07-06 07:46:41,518] [INFO]     geom_00001 | type=mesh | group=1 | mesh=pelvis
+[2026-07-06 07:46:41,518] [INFO]     geom_00002 | type=mesh | group=1 | mesh=pelvis_contour_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00003 | type=mesh | group=None | mesh=pelvis_contour_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_hip_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00004 | type=mesh | group=1 | mesh=left_hip_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00005 | type=mesh | group=None | mesh=left_hip_pitch_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_hip_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00006 | type=mesh | group=1 | mesh=left_hip_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00007 | type=mesh | group=None | mesh=left_hip_roll_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_hip_yaw_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00008 | type=mesh | group=1 | mesh=left_hip_yaw_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00009 | type=mesh | group=None | mesh=left_hip_yaw_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_knee_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00010 | type=mesh | group=1 | mesh=left_knee_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00011 | type=mesh | group=None | mesh=left_knee_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_ankle_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00012 | type=mesh | group=1 | mesh=left_ankle_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00013 | type=mesh | group=None | mesh=left_ankle_pitch_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_ankle_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00014 | type=mesh | group=1 | mesh=left_ankle_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00015 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO]     geom_00016 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO]     geom_00017 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO]     geom_00018 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] right_hip_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00019 | type=mesh | group=1 | mesh=right_hip_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00020 | type=mesh | group=None | mesh=right_hip_pitch_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] right_hip_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00021 | type=mesh | group=1 | mesh=right_hip_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00022 | type=mesh | group=None | mesh=right_hip_roll_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] right_hip_yaw_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00023 | type=mesh | group=1 | mesh=right_hip_yaw_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00024 | type=mesh | group=None | mesh=right_hip_yaw_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] right_knee_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00025 | type=mesh | group=1 | mesh=right_knee_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00026 | type=mesh | group=None | mesh=right_knee_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] right_ankle_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00027 | type=mesh | group=1 | mesh=right_ankle_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00028 | type=mesh | group=None | mesh=right_ankle_pitch_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] right_ankle_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00029 | type=mesh | group=1 | mesh=right_ankle_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00030 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO]     geom_00031 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO]     geom_00032 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO]     geom_00033 | type=implicit | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] waist_yaw_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00034 | type=mesh | group=1 | mesh=waist_yaw_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] waist_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00035 | type=mesh | group=1 | mesh=waist_roll_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] torso_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00036 | type=mesh | group=1 | mesh=torso_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00037 | type=mesh | group=None | mesh=torso_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00038 | type=mesh | group=1 | mesh=logo_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00039 | type=mesh | group=None | mesh=logo_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00040 | type=mesh | group=1 | mesh=head_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00041 | type=mesh | group=None | mesh=head_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00042 | type=mesh | group=1 | mesh=waist_support_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00043 | type=mesh | group=None | mesh=waist_support_link
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_shoulder_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00044 | type=mesh | group=1 | mesh=left_shoulder_pitch_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00045 | type=cylinder | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_shoulder_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00046 | type=mesh | group=1 | mesh=left_shoulder_roll_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00047 | type=cylinder | group=None | mesh=None
+[2026-07-06 07:46:41,518] [INFO] 
+[2026-07-06 07:46:41,518] [INFO] left_shoulder_yaw_link
+[2026-07-06 07:46:41,518] [INFO]     geom_00048 | type=mesh | group=1 | mesh=left_shoulder_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00049 | type=mesh | group=None | mesh=left_shoulder_yaw_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_elbow_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00050 | type=mesh | group=1 | mesh=left_elbow_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00051 | type=mesh | group=None | mesh=left_elbow_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_wrist_roll_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00052 | type=mesh | group=1 | mesh=left_wrist_roll_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00053 | type=mesh | group=None | mesh=left_wrist_roll_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_wrist_pitch_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00054 | type=mesh | group=1 | mesh=left_wrist_pitch_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00055 | type=mesh | group=None | mesh=left_wrist_pitch_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_wrist_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00056 | type=mesh | group=1 | mesh=left_wrist_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00057 | type=mesh | group=None | mesh=left_wrist_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00058 | type=mesh | group=1 | mesh=left_hand_palm_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00059 | type=mesh | group=None | mesh=left_hand_palm_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_hand_thumb_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00060 | type=mesh | group=1 | mesh=left_hand_thumb_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00061 | type=mesh | group=None | mesh=left_hand_thumb_0_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_hand_thumb_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00062 | type=mesh | group=1 | mesh=left_hand_thumb_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00063 | type=box | group=None | mesh=None
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_hand_thumb_2_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00064 | type=mesh | group=1 | mesh=left_hand_thumb_2_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00065 | type=mesh | group=None | mesh=left_hand_thumb_2_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_hand_middle_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00066 | type=mesh | group=1 | mesh=left_hand_middle_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00067 | type=mesh | group=None | mesh=left_hand_middle_0_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_hand_middle_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00068 | type=mesh | group=1 | mesh=left_hand_middle_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00069 | type=mesh | group=None | mesh=left_hand_middle_1_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_hand_index_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00070 | type=mesh | group=1 | mesh=left_hand_index_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00071 | type=mesh | group=None | mesh=left_hand_index_0_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] left_hand_index_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00072 | type=mesh | group=1 | mesh=left_hand_index_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00073 | type=mesh | group=None | mesh=left_hand_index_1_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_shoulder_pitch_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00074 | type=mesh | group=1 | mesh=right_shoulder_pitch_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00075 | type=cylinder | group=None | mesh=None
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_shoulder_roll_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00076 | type=mesh | group=1 | mesh=right_shoulder_roll_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00077 | type=cylinder | group=None | mesh=None
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_shoulder_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00078 | type=mesh | group=1 | mesh=right_shoulder_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00079 | type=mesh | group=None | mesh=right_shoulder_yaw_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_elbow_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00080 | type=mesh | group=1 | mesh=right_elbow_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00081 | type=mesh | group=None | mesh=right_elbow_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_wrist_roll_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00082 | type=mesh | group=1 | mesh=right_wrist_roll_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00083 | type=mesh | group=None | mesh=right_wrist_roll_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_wrist_pitch_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00084 | type=mesh | group=1 | mesh=right_wrist_pitch_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00085 | type=mesh | group=None | mesh=right_wrist_pitch_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_wrist_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00086 | type=mesh | group=1 | mesh=right_wrist_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00087 | type=mesh | group=None | mesh=right_wrist_yaw_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00088 | type=mesh | group=1 | mesh=right_hand_palm_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00089 | type=mesh | group=None | mesh=right_hand_palm_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_hand_thumb_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00090 | type=mesh | group=1 | mesh=right_hand_thumb_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00091 | type=mesh | group=None | mesh=right_hand_thumb_0_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_hand_thumb_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00092 | type=mesh | group=1 | mesh=right_hand_thumb_1_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00093 | type=box | group=None | mesh=None
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_hand_thumb_2_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00094 | type=mesh | group=1 | mesh=right_hand_thumb_2_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00095 | type=mesh | group=None | mesh=right_hand_thumb_2_link
+[2026-07-06 07:46:41,519] [INFO] 
+[2026-07-06 07:46:41,519] [INFO] right_hand_middle_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00096 | type=mesh | group=1 | mesh=right_hand_middle_0_link
+[2026-07-06 07:46:41,519] [INFO]     geom_00097 | type=mesh | group=None | mesh=right_hand_middle_0_link
+[2026-07-06 07:46:41,520] [INFO] 
+[2026-07-06 07:46:41,520] [INFO] right_hand_middle_1_link
+[2026-07-06 07:46:41,520] [INFO]     geom_00098 | type=mesh | group=1 | mesh=right_hand_middle_1_link
+[2026-07-06 07:46:41,520] [INFO]     geom_00099 | type=mesh | group=None | mesh=right_hand_middle_1_link
+[2026-07-06 07:46:41,520] [INFO] 
+[2026-07-06 07:46:41,520] [INFO] right_hand_index_0_link
+[2026-07-06 07:46:41,520] [INFO]     geom_00100 | type=mesh | group=1 | mesh=right_hand_index_0_link
+[2026-07-06 07:46:41,520] [INFO]     geom_00101 | type=mesh | group=None | mesh=right_hand_index_0_link
+[2026-07-06 07:46:41,520] [INFO] 
+[2026-07-06 07:46:41,520] [INFO] right_hand_index_1_link
+[2026-07-06 07:46:41,520] [INFO]     geom_00102 | type=mesh | group=1 | mesh=right_hand_index_1_link
+[2026-07-06 07:46:41,520] [INFO]     geom_00103 | type=mesh | group=None | mesh=right_hand_index_1_link
+[2026-07-06 07:46:41,520] [INFO] mesh: {'0': 50, 'None': 39}
+[2026-07-06 07:46:41,520] [INFO] implicit: {'None': 8}
+[2026-07-06 07:46:41,520] [INFO] cylinder: {'None': 4}
+[2026-07-06 07:46:41,520] [INFO] box: {'None': 2}

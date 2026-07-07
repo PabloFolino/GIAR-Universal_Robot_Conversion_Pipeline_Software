@@ -1,0 +1,488 @@
+{
+    "program": {
+        "name": "3-1_Coppelia_Kinematics_Check.py",
+        "version": "0.2",
+        "timestamp": "2026-07-07T16:15:48"
+    },
+    "robot": {
+        "name": "G1"
+    },
+    "files": {
+        "robot_database": "output\\G1\\1_robot_database.json",
+        "coppelia_plan": "output\\G1\\3_coppelia_plan.json"
+    },
+    "status": {
+        "database_loaded": true,
+        "plan_loaded": true,
+        "validation_completed": true
+    },
+    "summary": {
+        "total_bodies": 44,
+        "total_joints": 43,
+        "total_sites": 2,
+        "total_actuators": 43,
+        "total_sensors": 4
+    },
+    "statistics": {
+        "hierarchy_errors": 0,
+        "relative_frame_errors": 0,
+        "world_frame_errors": 0,
+        "joint_origin_errors": 0,
+        "joint_axis_errors": 0,
+        "maximum_position_error_mm": 0.0,
+        "maximum_rotation_error_deg": 0.0
+    },
+    "audits": {
+        "plan_integrity": {
+            "name": "Audit 01 - Plan Integrity",
+            "status": "PASS",
+            "statistics": {
+                "bodies_checked": 44,
+                "joints_checked": 43,
+                "sites_checked": 2,
+                "visual_meshes_checked": 50,
+                "collision_meshes_checked": 39,
+                "collision_geoms_checked": 14
+            },
+            "details": []
+        },
+        "kinematic_tree": {
+            "name": "Audit 02 - Kinematic Tree",
+            "status": "PASS",
+            "statistics": {
+                "bodies_checked": 44,
+                "roots_found": 1,
+                "parent_checks": 43,
+                "parent_errors": 0,
+                "children_checks": 43,
+                "children_errors": 0,
+                "consistency_checks": 43,
+                "consistency_errors": 0,
+                "child_reference_checks": 43,
+                "child_reference_errors": 0,
+                "cycle_checks": 44,
+                "cycle_errors": 0,
+                "reachable_bodies": 44,
+                "unreachable_bodies": 0,
+                "joint_checks": 43,
+                "joint_errors": 0,
+                "relation_checks": 43,
+                "missing_joints": 0,
+                "duplicated_joints": 0
+            },
+            "details": []
+        },
+        "relative_frames": {
+            "name": "Audit 03 - Relative Frames",
+            "status": "PASS",
+            "statistics": {
+                "body_position_checks": 44,
+                "body_position_errors": 0,
+                "missing_bodies": 0,
+                "invalid_positions": 0,
+                "body_orientation_checks": 44,
+                "body_orientation_errors": 0,
+                "joint_position_checks": 43,
+                "joint_position_errors": 0,
+                "joint_orientation_checks": 43,
+                "joint_orientation_errors": 0,
+                "site_position_checks": 2,
+                "site_position_errors": 0,
+                "site_orientation_checks": 2,
+                "site_orientation_errors": 0,
+                "visual_mesh_checks": 50,
+                "visual_mesh_errors": 0,
+                "collision_checks": 0,
+                "collision_errors": 0,
+                "consistency_checks": 0,
+                "consistency_errors": 0,
+                "body_reference_checks": 44,
+                "body_reference_errors": 0,
+                "joint_reference_checks": 43,
+                "joint_reference_errors": 0,
+                "site_reference_checks": 2,
+                "site_reference_errors": 0,
+                "mesh_reference_checks": 89,
+                "mesh_reference_errors": 0,
+                "reference_checks": 178,
+                "reference_errors": 0,
+                "missing_orientations": 0,
+                "missing_joints": 0,
+                "missing_joint_orientations": 0,
+                "missing_sites": 0,
+                "missing_site_orientations": 0,
+                "missing_visual_meshes": 0,
+                "collision_mesh_checks": 39,
+                "missing_collision_meshes": 0,
+                "collision_mesh_errors": 0,
+                "collision_geom_checks": 14,
+                "missing_collision_geoms": 0,
+                "collision_geom_errors": 0
+            },
+            "details": []
+        },
+        "dynamics": {
+            "name": "Audit 04 - Dynamics",
+            "status": "PASS",
+            "statistics": {},
+            "details": [],
+            "dy001": {
+                "checked": 43,
+                "configured": 12,
+                "missing": 0,
+                "missing_group": 0,
+                "missing_default_position": 0,
+                "missing_kp": 0,
+                "missing_kd": 0,
+                "details": [],
+                "result": "PASS"
+            },
+            "dy002": {
+                "checked": 13,
+                "configured": 12,
+                "missing_limits": 0,
+                "outside_limits": 0,
+                "details": [],
+                "result": "PASS"
+            },
+            "dy003": {
+                "checked": 13,
+                "configured": 12,
+                "missing_group": 0,
+                "invalid_group": 0,
+                "missing_kp": 0,
+                "invalid_kp": 0,
+                "missing_kd": 0,
+                "invalid_kd": 0,
+                "details": [],
+                "result": "PASS"
+            },
+            "dy004": {
+                "robot_joints": 43,
+                "configured": 12,
+                "not_configured": 31,
+                "coverage": 27.906976744186046,
+                "details": [
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'waist_yaw_joint' has no controller configuration.",
+                        "joint": "waist_yaw_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'waist_roll_joint' has no controller configuration.",
+                        "joint": "waist_roll_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'waist_pitch_joint' has no controller configuration.",
+                        "joint": "waist_pitch_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_shoulder_pitch_joint' has no controller configuration.",
+                        "joint": "left_shoulder_pitch_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_shoulder_roll_joint' has no controller configuration.",
+                        "joint": "left_shoulder_roll_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_shoulder_yaw_joint' has no controller configuration.",
+                        "joint": "left_shoulder_yaw_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_elbow_joint' has no controller configuration.",
+                        "joint": "left_elbow_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_wrist_roll_joint' has no controller configuration.",
+                        "joint": "left_wrist_roll_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_wrist_pitch_joint' has no controller configuration.",
+                        "joint": "left_wrist_pitch_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_wrist_yaw_joint' has no controller configuration.",
+                        "joint": "left_wrist_yaw_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_hand_thumb_0_joint' has no controller configuration.",
+                        "joint": "left_hand_thumb_0_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_hand_thumb_1_joint' has no controller configuration.",
+                        "joint": "left_hand_thumb_1_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_hand_thumb_2_joint' has no controller configuration.",
+                        "joint": "left_hand_thumb_2_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_hand_middle_0_joint' has no controller configuration.",
+                        "joint": "left_hand_middle_0_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_hand_middle_1_joint' has no controller configuration.",
+                        "joint": "left_hand_middle_1_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_hand_index_0_joint' has no controller configuration.",
+                        "joint": "left_hand_index_0_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'left_hand_index_1_joint' has no controller configuration.",
+                        "joint": "left_hand_index_1_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_shoulder_pitch_joint' has no controller configuration.",
+                        "joint": "right_shoulder_pitch_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_shoulder_roll_joint' has no controller configuration.",
+                        "joint": "right_shoulder_roll_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_shoulder_yaw_joint' has no controller configuration.",
+                        "joint": "right_shoulder_yaw_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_elbow_joint' has no controller configuration.",
+                        "joint": "right_elbow_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_wrist_roll_joint' has no controller configuration.",
+                        "joint": "right_wrist_roll_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_wrist_pitch_joint' has no controller configuration.",
+                        "joint": "right_wrist_pitch_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_wrist_yaw_joint' has no controller configuration.",
+                        "joint": "right_wrist_yaw_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_hand_thumb_0_joint' has no controller configuration.",
+                        "joint": "right_hand_thumb_0_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_hand_thumb_1_joint' has no controller configuration.",
+                        "joint": "right_hand_thumb_1_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_hand_thumb_2_joint' has no controller configuration.",
+                        "joint": "right_hand_thumb_2_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_hand_middle_0_joint' has no controller configuration.",
+                        "joint": "right_hand_middle_0_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_hand_middle_1_joint' has no controller configuration.",
+                        "joint": "right_hand_middle_1_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_hand_index_0_joint' has no controller configuration.",
+                        "joint": "right_hand_index_0_joint"
+                    },
+                    {
+                        "code": "DY004A",
+                        "message": "Joint 'right_hand_index_1_joint' has no controller configuration.",
+                        "joint": "right_hand_index_1_joint"
+                    }
+                ],
+                "result": "PASS"
+            },
+            "dy005": {
+                "checked": 12,
+                "missing_database_joint": 0,
+                "missing_plan_joint": 0,
+                "joint_id_errors": 0,
+                "parent_errors": 12,
+                "child_errors": 12,
+                "parent_id_errors": 0,
+                "child_id_errors": 0,
+                "type_errors": 0,
+                "axis_errors": 0,
+                "range_errors": 0,
+                "details": [
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'left_hip_yaw_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : left_hip_roll_link",
+                        "joint": "left_hip_yaw_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'left_hip_yaw_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : left_hip_yaw_link",
+                        "joint": "left_hip_yaw_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'left_hip_roll_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : left_hip_pitch_link",
+                        "joint": "left_hip_roll_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'left_hip_roll_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : left_hip_roll_link",
+                        "joint": "left_hip_roll_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'left_hip_pitch_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : pelvis",
+                        "joint": "left_hip_pitch_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'left_hip_pitch_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : left_hip_pitch_link",
+                        "joint": "left_hip_pitch_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'left_knee_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : left_hip_yaw_link",
+                        "joint": "left_knee_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'left_knee_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : left_knee_link",
+                        "joint": "left_knee_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'left_ankle_pitch_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : left_knee_link",
+                        "joint": "left_ankle_pitch_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'left_ankle_pitch_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : left_ankle_pitch_link",
+                        "joint": "left_ankle_pitch_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'left_ankle_roll_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : left_ankle_pitch_link",
+                        "joint": "left_ankle_roll_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'left_ankle_roll_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : left_ankle_roll_link",
+                        "joint": "left_ankle_roll_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'right_hip_yaw_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : right_hip_roll_link",
+                        "joint": "right_hip_yaw_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'right_hip_yaw_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : right_hip_yaw_link",
+                        "joint": "right_hip_yaw_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'right_hip_roll_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : right_hip_pitch_link",
+                        "joint": "right_hip_roll_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'right_hip_roll_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : right_hip_roll_link",
+                        "joint": "right_hip_roll_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'right_hip_pitch_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : pelvis",
+                        "joint": "right_hip_pitch_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'right_hip_pitch_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : right_hip_pitch_link",
+                        "joint": "right_hip_pitch_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'right_knee_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : right_hip_yaw_link",
+                        "joint": "right_knee_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'right_knee_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : right_knee_link",
+                        "joint": "right_knee_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'right_ankle_pitch_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : right_knee_link",
+                        "joint": "right_ankle_pitch_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'right_ankle_pitch_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : right_ankle_pitch_link",
+                        "joint": "right_ankle_pitch_joint",
+                        "field": "child_body"
+                    },
+                    {
+                        "code": "DY005D",
+                        "message": "Joint 'right_ankle_roll_joint' field 'parent_body' mismatch.\nDatabase : None\nPlan     : right_ankle_pitch_link",
+                        "joint": "right_ankle_roll_joint",
+                        "field": "parent_body"
+                    },
+                    {
+                        "code": "DY005E",
+                        "message": "Joint 'right_ankle_roll_joint' field 'child_body' mismatch.\nDatabase : None\nPlan     : right_ankle_roll_link",
+                        "joint": "right_ankle_roll_joint",
+                        "field": "child_body"
+                    }
+                ],
+                "result": "FAIL"
+            }
+        }
+    },
+    "warnings": [],
+    "errors": []
+}

@@ -1,0 +1,9 @@
+[2026-07-06 04:08:06,590] [INFO] ====================================
+[2026-07-06 04:08:06,590] [INFO] STEP 3 - COPPELIA PLAN BUILD
+[2026-07-06 04:08:06,590] [INFO] ====================================
+[2026-07-06 04:08:06,591] [INFO] Visual meshes: 50
+[2026-07-06 04:08:06,592] [INFO] Collision meshes: 39
+[2026-07-06 04:08:06,592] [INFO] Collision geoms: 14
+[2026-07-06 04:08:06,596] [INFO] Bodies processed: 44
+[2026-07-06 04:08:06,596] [INFO] Plan saved:
+[2026-07-06 04:08:06,596] [INFO] C:\Users\pfoli\Documents\Facultad\GIAR2026\UnitreeRL_GYM\Repositorio\unitree_rl_gym\GIAR\G1_importer\output\G1\3_coppelia_plan.json

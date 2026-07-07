@@ -1,0 +1,1311 @@
+{
+    "bodies": {
+        "pelvis": {
+            "handle": 280,
+            "parent": "G1",
+            "position": [
+                0.0,
+                0.0,
+                0.793
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hip_pitch_link": {
+            "handle": 281,
+            "parent": "left_hip_pitch_joint",
+            "position": [
+                0.0,
+                0.064452,
+                -0.1027
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hip_roll_link": {
+            "handle": 282,
+            "parent": "left_hip_roll_joint",
+            "position": [
+                3.533052681101045e-19,
+                0.052,
+                -0.030465
+            ],
+            "quaternion": [
+                0.996178685660368,
+                -5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "left_hip_yaw_link": {
+            "handle": 283,
+            "parent": "left_hip_yaw_joint",
+            "position": [
+                0.025001,
+                0.0,
+                -0.12412
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_knee_link": {
+            "handle": 284,
+            "parent": "left_knee_joint",
+            "position": [
+                -0.078273,
+                0.0021489,
+                -0.17734
+            ],
+            "quaternion": [
+                -0.996178685660368,
+                5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "left_ankle_pitch_link": {
+            "handle": 285,
+            "parent": "left_ankle_pitch_joint",
+            "position": [
+                0.0,
+                -9.4445e-05,
+                -0.30001
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_ankle_roll_link": {
+            "handle": 286,
+            "parent": "left_ankle_roll_joint",
+            "position": [
+                0.0,
+                0.0,
+                -0.017558
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hip_pitch_link": {
+            "handle": 287,
+            "parent": "right_hip_pitch_joint",
+            "position": [
+                0.0,
+                -0.064452,
+                -0.1027
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hip_roll_link": {
+            "handle": 288,
+            "parent": "right_hip_roll_joint",
+            "position": [
+                -5.008239536913782e-19,
+                -0.052,
+                -0.030465
+            ],
+            "quaternion": [
+                0.996178685660368,
+                -5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "right_hip_yaw_link": {
+            "handle": 289,
+            "parent": "right_hip_yaw_joint",
+            "position": [
+                0.025001,
+                0.0,
+                -0.12412
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_knee_link": {
+            "handle": 290,
+            "parent": "right_knee_joint",
+            "position": [
+                -0.078273,
+                -0.0021489,
+                -0.17734
+            ],
+            "quaternion": [
+                -0.996178685660368,
+                5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "right_ankle_pitch_link": {
+            "handle": 291,
+            "parent": "right_ankle_pitch_joint",
+            "position": [
+                0.0,
+                9.4445e-05,
+                -0.30001
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_ankle_roll_link": {
+            "handle": 292,
+            "parent": "right_ankle_roll_joint",
+            "position": [
+                0.0,
+                0.0,
+                -0.017558
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "waist_yaw_link": {
+            "handle": 293,
+            "parent": "waist_yaw_joint",
+            "position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "waist_roll_link": {
+            "handle": 294,
+            "parent": "waist_roll_joint",
+            "position": [
+                -0.0039635,
+                0.0,
+                0.035
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "torso_link": {
+            "handle": 295,
+            "parent": "waist_pitch_joint",
+            "position": [
+                0.0,
+                0.0,
+                0.019
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_shoulder_pitch_link": {
+            "handle": 296,
+            "parent": "left_shoulder_pitch_joint",
+            "position": [
+                0.0039563,
+                0.10022,
+                0.23778
+            ],
+            "quaternion": [
+                -0.9902641396131313,
+                -0.13920101962536,
+                -1.3872201955795891e-05,
+                9.868681391352761e-05
+            ]
+        },
+        "left_shoulder_roll_link": {
+            "handle": 297,
+            "parent": "left_shoulder_roll_joint",
+            "position": [
+                -3.3372031139963707e-19,
+                0.038,
+                -0.01383100000000001
+            ],
+            "quaternion": [
+                0.9902682191424201,
+                -0.13917203079821716,
+                8.521829102393677e-18,
+                6.063644024350573e-17
+            ]
+        },
+        "left_shoulder_yaw_link": {
+            "handle": 298,
+            "parent": "left_shoulder_yaw_joint",
+            "position": [
+                0.0,
+                0.00624,
+                -0.1032
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_elbow_link": {
+            "handle": 299,
+            "parent": "left_elbow_joint",
+            "position": [
+                0.015783,
+                0.0,
+                -0.080518
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_wrist_roll_link": {
+            "handle": 300,
+            "parent": "left_wrist_roll_joint",
+            "position": [
+                0.1,
+                0.00188791,
+                -0.01
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_wrist_pitch_link": {
+            "handle": 301,
+            "parent": "left_wrist_pitch_joint",
+            "position": [
+                0.038,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_wrist_yaw_link": {
+            "handle": 302,
+            "parent": "left_wrist_yaw_joint",
+            "position": [
+                0.046,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_thumb_0_link": {
+            "handle": 303,
+            "parent": "left_hand_thumb_0_joint",
+            "position": [
+                0.067,
+                0.003,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_thumb_1_link": {
+            "handle": 304,
+            "parent": "left_hand_thumb_1_joint",
+            "position": [
+                -0.0025,
+                -0.0193,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_thumb_2_link": {
+            "handle": 305,
+            "parent": "left_hand_thumb_2_joint",
+            "position": [
+                0.0,
+                -0.0458,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_middle_0_link": {
+            "handle": 306,
+            "parent": "left_hand_middle_0_joint",
+            "position": [
+                0.1192,
+                0.0046,
+                -0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_middle_1_link": {
+            "handle": 307,
+            "parent": "left_hand_middle_1_joint",
+            "position": [
+                0.0458,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_index_0_link": {
+            "handle": 308,
+            "parent": "left_hand_index_0_joint",
+            "position": [
+                0.1192,
+                0.0046,
+                0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_index_1_link": {
+            "handle": 309,
+            "parent": "left_hand_index_1_joint",
+            "position": [
+                0.0458,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_shoulder_pitch_link": {
+            "handle": 310,
+            "parent": "right_shoulder_pitch_joint",
+            "position": [
+                0.0039563,
+                -0.10021,
+                0.23778
+            ],
+            "quaternion": [
+                0.9902641396131313,
+                -0.13920101962536,
+                1.3872201955795891e-05,
+                9.868681391352761e-05
+            ]
+        },
+        "right_shoulder_roll_link": {
+            "handle": 311,
+            "parent": "right_shoulder_roll_joint",
+            "position": [
+                -1.970461386865707e-19,
+                -0.038,
+                -0.013830999999999982
+            ],
+            "quaternion": [
+                -0.9902682191424201,
+                -0.13917203079821716,
+                -8.521829102393677e-18,
+                6.063644024350573e-17
+            ]
+        },
+        "right_shoulder_yaw_link": {
+            "handle": 312,
+            "parent": "right_shoulder_yaw_joint",
+            "position": [
+                0.0,
+                -0.00624,
+                -0.1032
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_elbow_link": {
+            "handle": 313,
+            "parent": "right_elbow_joint",
+            "position": [
+                0.015783,
+                0.0,
+                -0.080518
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_wrist_roll_link": {
+            "handle": 314,
+            "parent": "right_wrist_roll_joint",
+            "position": [
+                0.1,
+                -0.00188791,
+                -0.01
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_wrist_pitch_link": {
+            "handle": 315,
+            "parent": "right_wrist_pitch_joint",
+            "position": [
+                0.038,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_wrist_yaw_link": {
+            "handle": 316,
+            "parent": "right_wrist_yaw_joint",
+            "position": [
+                0.046,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_thumb_0_link": {
+            "handle": 317,
+            "parent": "right_hand_thumb_0_joint",
+            "position": [
+                0.067,
+                -0.003,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_thumb_1_link": {
+            "handle": 318,
+            "parent": "right_hand_thumb_1_joint",
+            "position": [
+                -0.0025,
+                0.0193,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_thumb_2_link": {
+            "handle": 319,
+            "parent": "right_hand_thumb_2_joint",
+            "position": [
+                0.0,
+                0.0458,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_middle_0_link": {
+            "handle": 320,
+            "parent": "right_hand_middle_0_joint",
+            "position": [
+                0.1192,
+                -0.0046,
+                -0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_middle_1_link": {
+            "handle": 321,
+            "parent": "right_hand_middle_1_joint",
+            "position": [
+                0.0458,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_index_0_link": {
+            "handle": 322,
+            "parent": "right_hand_index_0_joint",
+            "position": [
+                0.1192,
+                -0.0046,
+                0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_index_1_link": {
+            "handle": 323,
+            "parent": "right_hand_index_1_joint",
+            "position": [
+                0.0458,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    },
+    "joints": {
+        "left_hip_pitch_joint": {
+            "handle": 324,
+            "parent": "pelvis",
+            "position": [
+                0.0,
+                0.064452,
+                -0.10270000000000001
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hip_roll_joint": {
+            "handle": 325,
+            "parent": "left_hip_pitch_link",
+            "position": [
+                0.0,
+                0.052,
+                -0.030465000000000006
+            ],
+            "quaternion": [
+                0.996178685660368,
+                -5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "left_hip_yaw_joint": {
+            "handle": 326,
+            "parent": "left_hip_roll_link",
+            "position": [
+                0.025000999999999995,
+                3.469446951953614e-17,
+                -0.12411999999999998
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_knee_joint": {
+            "handle": 327,
+            "parent": "left_hip_yaw_link",
+            "position": [
+                -0.078273,
+                0.0021489,
+                -0.17734
+            ],
+            "quaternion": [
+                -0.996178685660368,
+                5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "left_ankle_pitch_joint": {
+            "handle": 328,
+            "parent": "left_knee_link",
+            "position": [
+                -1.3877787807814457e-17,
+                -9.444499999997991e-05,
+                -0.30001
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_ankle_roll_joint": {
+            "handle": 329,
+            "parent": "left_ankle_pitch_link",
+            "position": [
+                0.0,
+                0.0,
+                -0.017558000000000018
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hip_pitch_joint": {
+            "handle": 330,
+            "parent": "pelvis",
+            "position": [
+                0.0,
+                -0.064452,
+                -0.10270000000000001
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hip_roll_joint": {
+            "handle": 331,
+            "parent": "right_hip_pitch_link",
+            "position": [
+                0.0,
+                -0.052,
+                -0.030465000000000006
+            ],
+            "quaternion": [
+                0.996178685660368,
+                -5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "right_hip_yaw_joint": {
+            "handle": 332,
+            "parent": "right_hip_roll_link",
+            "position": [
+                0.025000999999999995,
+                0.0,
+                -0.12411999999999998
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_knee_joint": {
+            "handle": 333,
+            "parent": "right_hip_yaw_link",
+            "position": [
+                -0.078273,
+                -0.0021489,
+                -0.17734
+            ],
+            "quaternion": [
+                -0.996178685660368,
+                5.3479451590808946e-18,
+                -0.08733857244071258,
+                6.099835193863935e-17
+            ]
+        },
+        "right_ankle_pitch_joint": {
+            "handle": 334,
+            "parent": "right_knee_link",
+            "position": [
+                -1.3877787807814457e-17,
+                9.444500000002154e-05,
+                -0.30001
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_ankle_roll_joint": {
+            "handle": 335,
+            "parent": "right_ankle_pitch_link",
+            "position": [
+                0.0,
+                0.0,
+                -0.017558000000000018
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "waist_yaw_joint": {
+            "handle": 336,
+            "parent": "pelvis",
+            "position": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "waist_roll_joint": {
+            "handle": 337,
+            "parent": "waist_yaw_link",
+            "position": [
+                -0.0039635,
+                0.0,
+                0.035
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "waist_pitch_joint": {
+            "handle": 338,
+            "parent": "waist_roll_link",
+            "position": [
+                0.0,
+                0.0,
+                0.019
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_shoulder_pitch_joint": {
+            "handle": 339,
+            "parent": "torso_link",
+            "position": [
+                0.0039563,
+                0.10022,
+                0.23778
+            ],
+            "quaternion": [
+                -0.9902641396131313,
+                -0.13920101962536,
+                -1.3872201955795891e-05,
+                9.868681391352761e-05
+            ]
+        },
+        "left_shoulder_roll_joint": {
+            "handle": 340,
+            "parent": "left_shoulder_pitch_link",
+            "position": [
+                -6.071532165918825e-18,
+                0.03799999999999998,
+                -0.013831000000000149
+            ],
+            "quaternion": [
+                0.9902682191424201,
+                -0.13917203079821713,
+                8.526233647061787e-18,
+                6.064162979277712e-17
+            ]
+        },
+        "left_shoulder_yaw_joint": {
+            "handle": 341,
+            "parent": "left_shoulder_roll_link",
+            "position": [
+                1.018169081991605e-19,
+                0.006239999999999989,
+                -0.10320000000000001
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_elbow_joint": {
+            "handle": 342,
+            "parent": "left_shoulder_yaw_link",
+            "position": [
+                0.015783,
+                0.0,
+                -0.080518
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_wrist_roll_joint": {
+            "handle": 343,
+            "parent": "left_elbow_link",
+            "position": [
+                0.1,
+                0.00188791,
+                -0.009999999999999995
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_wrist_pitch_joint": {
+            "handle": 344,
+            "parent": "left_wrist_roll_link",
+            "position": [
+                0.038,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_wrist_yaw_joint": {
+            "handle": 345,
+            "parent": "left_wrist_pitch_link",
+            "position": [
+                0.046,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_thumb_0_joint": {
+            "handle": 346,
+            "parent": "left_wrist_yaw_link",
+            "position": [
+                0.067,
+                0.003,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_thumb_1_joint": {
+            "handle": 347,
+            "parent": "left_hand_thumb_0_link",
+            "position": [
+                -0.0025000000000000022,
+                -0.0193,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_thumb_2_joint": {
+            "handle": 348,
+            "parent": "left_hand_thumb_1_link",
+            "position": [
+                0.0,
+                -0.0458,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_middle_0_joint": {
+            "handle": 349,
+            "parent": "left_wrist_yaw_link",
+            "position": [
+                0.1192,
+                0.0046,
+                -0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_middle_1_joint": {
+            "handle": 350,
+            "parent": "left_hand_middle_0_link",
+            "position": [
+                0.04580000000000001,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_index_0_joint": {
+            "handle": 351,
+            "parent": "left_wrist_yaw_link",
+            "position": [
+                0.1192,
+                0.0046,
+                0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "left_hand_index_1_joint": {
+            "handle": 352,
+            "parent": "left_hand_index_0_link",
+            "position": [
+                0.04580000000000001,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_shoulder_pitch_joint": {
+            "handle": 353,
+            "parent": "torso_link",
+            "position": [
+                0.0039563,
+                -0.10021,
+                0.23778
+            ],
+            "quaternion": [
+                0.9902641396131313,
+                -0.13920101962536,
+                1.3872201955795891e-05,
+                9.868681391352761e-05
+            ]
+        },
+        "right_shoulder_roll_joint": {
+            "handle": 354,
+            "parent": "right_shoulder_pitch_link",
+            "position": [
+                0.0,
+                -0.03799999999999996,
+                -0.013831000000000204
+            ],
+            "quaternion": [
+                -0.9902682191424201,
+                -0.13917203079821713,
+                -8.526233647061787e-18,
+                6.064162979277712e-17
+            ]
+        },
+        "right_shoulder_yaw_joint": {
+            "handle": 355,
+            "parent": "right_shoulder_roll_link",
+            "position": [
+                1.7431298675147757e-18,
+                -0.0062399999999999956,
+                -0.10319999999999999
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_elbow_joint": {
+            "handle": 356,
+            "parent": "right_shoulder_yaw_link",
+            "position": [
+                0.015783,
+                0.0,
+                -0.080518
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_wrist_roll_joint": {
+            "handle": 357,
+            "parent": "right_elbow_link",
+            "position": [
+                0.1,
+                -0.00188791,
+                -0.009999999999999995
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_wrist_pitch_joint": {
+            "handle": 358,
+            "parent": "right_wrist_roll_link",
+            "position": [
+                0.038,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_wrist_yaw_joint": {
+            "handle": 359,
+            "parent": "right_wrist_pitch_link",
+            "position": [
+                0.046,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_thumb_0_joint": {
+            "handle": 360,
+            "parent": "right_wrist_yaw_link",
+            "position": [
+                0.067,
+                -0.003,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_thumb_1_joint": {
+            "handle": 361,
+            "parent": "right_hand_thumb_0_link",
+            "position": [
+                -0.0025000000000000022,
+                0.0193,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_thumb_2_joint": {
+            "handle": 362,
+            "parent": "right_hand_thumb_1_link",
+            "position": [
+                0.0,
+                0.0458,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_middle_0_joint": {
+            "handle": 363,
+            "parent": "right_wrist_yaw_link",
+            "position": [
+                0.1192,
+                -0.0046,
+                -0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_middle_1_joint": {
+            "handle": 364,
+            "parent": "right_hand_middle_0_link",
+            "position": [
+                0.04580000000000001,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_index_0_joint": {
+            "handle": 365,
+            "parent": "right_wrist_yaw_link",
+            "position": [
+                0.1192,
+                -0.0046,
+                0.0285
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        "right_hand_index_1_joint": {
+            "handle": 366,
+            "parent": "right_hand_index_0_link",
+            "position": [
+                0.04580000000000001,
+                0.0,
+                0.0
+            ],
+            "quaternion": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    }
+}

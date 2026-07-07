@@ -1,0 +1,84 @@
+{
+"_comment_1": "Global configuration for robot import pipeline",
+"robot_definition": {
+        "robot": "G1",
+        "mesh_directory": "meshes",
+        "xml_file": "g1_29dof_with_hand.xml",
+        "env_file": "g1_env.py",
+        "config_file": "g1_config.py"
+
+},
+
+"_comment_2": "Global configuration del entorno",
+"config_environment":{
+    "_comment_3": "log level puede ser INFO o DEBUG",
+    "log_level": "INFO",
+    "_comment_4": "Puede ser true o false",
+    "build_visuals": true,
+    "_comment_5": "Puede ser true o false",
+    "build_collision_shapes": true,
+    "_comment_6": "Puede ser true o false",
+    "build_sensor_frames": true
+},
+
+"_comment_7": "Configuradi'on de directorios",
+"paths": {
+    "input_root": "input",
+    "output_root": "output"
+},
+
+"_comment_8": "Extrae todos los parametros del robot",
+"step1": {
+    "output_database": "1_robot_database.json",
+    "output_log": "1_Extractor_XML.log"
+},
+
+"_comment_9": "Extrae la parte dinamica",
+"step11": {
+    "output_database": "1-1_robot_dynamics.json",
+    "output_log": "1-1_Extractor_Dynamics.log"
+},
+
+"_comment_10": "Analiza los parametros",
+"step2": {
+    "output_anaysis": "2_geom_analysis.json",
+    "output_anaysis_log": "2_Coppelia_Model_Plan_Analyze.log"
+},
+
+"_comment_11": "Genera el archivo el robot",
+"step3": {
+    "coppelia_plan_file": "3_coppelia_plan.json",
+    "coppelia_plan_log_file": "3_Coppelia_Model_Plan_Build.log"
+},
+
+"_comment_12": "Chequea la reconstrucción de la cadena cinemática",
+"step31": {
+    "report_file": "3-1_Coppelia_Kinematics_Check.json",
+    "log_file": "3-1_Coppelia_Kinematics_Check.log"
+},
+
+"_comment_13": "Parámetros del chequeo cinemático",
+"kinematics_check": {
+    "enabled": true,
+    "position_tolerance_mm": 0.001,
+    "rotation_tolerance_deg": 0.001,
+    "check_hierarchy": true,
+    "check_relative_frames": true,
+    "check_world_frames": true,
+    "check_joint_origins": true,
+    "check_joint_axes": true,
+    "stop_on_error": false
+},
+
+"_comment_14": "Tolerancia de auditoria",
+"audit": {
+    "position_tolerance": 1e-9,
+    "rotation_tolerance": 1e-9
+},
+
+"_comment_15": "Genera el robot en la escena y lo chequea",
+"step4": {
+    "scene_check_file":"4_check_scene_state.json",
+    "builder_log_file": "4_Coppelia_Builder.log"
+}
+}

@@ -1,0 +1,1031 @@
+{
+    "summary": {
+        "total_geoms": 103,
+        "mesh_geoms": 89,
+        "primitive_geoms": 14
+    },
+    "geom_types": {
+        "mesh": 89,
+        "implicit": 8,
+        "cylinder": 4,
+        "box": 2
+    },
+    "groups": {
+        "1": 50,
+        "None": 53
+    },
+    "contype": {
+        "0": 50,
+        "None": 53
+    },
+    "conaffinity": {
+        "0": 50,
+        "None": 53
+    },
+    "type_group_matrix": {
+        "mesh": {
+            "1": 50,
+            "None": 39
+        },
+        "implicit": {
+            "None": 8
+        },
+        "cylinder": {
+            "None": 4
+        },
+        "box": {
+            "None": 2
+        }
+    },
+    "type_contype_matrix": {
+        "mesh": {
+            "0": 50,
+            "None": 39
+        },
+        "implicit": {
+            "None": 8
+        },
+        "cylinder": {
+            "None": 4
+        },
+        "box": {
+            "None": 2
+        }
+    },
+    "type_conaffinity_matrix": {
+        "mesh": {
+            "0": 50,
+            "None": 39
+        },
+        "implicit": {
+            "None": 8
+        },
+        "cylinder": {
+            "None": 4
+        },
+        "box": {
+            "None": 2
+        }
+    },
+    "body_geom_count": {
+        "pelvis": 3,
+        "left_hip_pitch_link": 2,
+        "left_hip_roll_link": 2,
+        "left_hip_yaw_link": 2,
+        "left_knee_link": 2,
+        "left_ankle_pitch_link": 2,
+        "left_ankle_roll_link": 5,
+        "right_hip_pitch_link": 2,
+        "right_hip_roll_link": 2,
+        "right_hip_yaw_link": 2,
+        "right_knee_link": 2,
+        "right_ankle_pitch_link": 2,
+        "right_ankle_roll_link": 5,
+        "waist_yaw_link": 1,
+        "waist_roll_link": 1,
+        "torso_link": 8,
+        "left_shoulder_pitch_link": 2,
+        "left_shoulder_roll_link": 2,
+        "left_shoulder_yaw_link": 2,
+        "left_elbow_link": 2,
+        "left_wrist_roll_link": 2,
+        "left_wrist_pitch_link": 2,
+        "left_wrist_yaw_link": 4,
+        "left_hand_thumb_0_link": 2,
+        "left_hand_thumb_1_link": 2,
+        "left_hand_thumb_2_link": 2,
+        "left_hand_middle_0_link": 2,
+        "left_hand_middle_1_link": 2,
+        "left_hand_index_0_link": 2,
+        "left_hand_index_1_link": 2,
+        "right_shoulder_pitch_link": 2,
+        "right_shoulder_roll_link": 2,
+        "right_shoulder_yaw_link": 2,
+        "right_elbow_link": 2,
+        "right_wrist_roll_link": 2,
+        "right_wrist_pitch_link": 2,
+        "right_wrist_yaw_link": 4,
+        "right_hand_thumb_0_link": 2,
+        "right_hand_thumb_1_link": 2,
+        "right_hand_thumb_2_link": 2,
+        "right_hand_middle_0_link": 2,
+        "right_hand_middle_1_link": 2,
+        "right_hand_index_0_link": 2,
+        "right_hand_index_1_link": 2
+    },
+    "body_geom_details": {
+        "pelvis": [
+            {
+                "geom": "geom_00001",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "pelvis"
+            },
+            {
+                "geom": "geom_00002",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "pelvis_contour_link"
+            },
+            {
+                "geom": "geom_00003",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "pelvis_contour_link"
+            }
+        ],
+        "left_hip_pitch_link": [
+            {
+                "geom": "geom_00004",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hip_pitch_link"
+            },
+            {
+                "geom": "geom_00005",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hip_pitch_link"
+            }
+        ],
+        "left_hip_roll_link": [
+            {
+                "geom": "geom_00006",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hip_roll_link"
+            },
+            {
+                "geom": "geom_00007",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hip_roll_link"
+            }
+        ],
+        "left_hip_yaw_link": [
+            {
+                "geom": "geom_00008",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hip_yaw_link"
+            },
+            {
+                "geom": "geom_00009",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hip_yaw_link"
+            }
+        ],
+        "left_knee_link": [
+            {
+                "geom": "geom_00010",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_knee_link"
+            },
+            {
+                "geom": "geom_00011",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_knee_link"
+            }
+        ],
+        "left_ankle_pitch_link": [
+            {
+                "geom": "geom_00012",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_ankle_pitch_link"
+            },
+            {
+                "geom": "geom_00013",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_ankle_pitch_link"
+            }
+        ],
+        "left_ankle_roll_link": [
+            {
+                "geom": "geom_00014",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_ankle_roll_link"
+            },
+            {
+                "geom": "geom_00015",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            },
+            {
+                "geom": "geom_00016",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            },
+            {
+                "geom": "geom_00017",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            },
+            {
+                "geom": "geom_00018",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "right_hip_pitch_link": [
+            {
+                "geom": "geom_00019",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hip_pitch_link"
+            },
+            {
+                "geom": "geom_00020",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hip_pitch_link"
+            }
+        ],
+        "right_hip_roll_link": [
+            {
+                "geom": "geom_00021",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hip_roll_link"
+            },
+            {
+                "geom": "geom_00022",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hip_roll_link"
+            }
+        ],
+        "right_hip_yaw_link": [
+            {
+                "geom": "geom_00023",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hip_yaw_link"
+            },
+            {
+                "geom": "geom_00024",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hip_yaw_link"
+            }
+        ],
+        "right_knee_link": [
+            {
+                "geom": "geom_00025",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_knee_link"
+            },
+            {
+                "geom": "geom_00026",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_knee_link"
+            }
+        ],
+        "right_ankle_pitch_link": [
+            {
+                "geom": "geom_00027",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_ankle_pitch_link"
+            },
+            {
+                "geom": "geom_00028",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_ankle_pitch_link"
+            }
+        ],
+        "right_ankle_roll_link": [
+            {
+                "geom": "geom_00029",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_ankle_roll_link"
+            },
+            {
+                "geom": "geom_00030",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            },
+            {
+                "geom": "geom_00031",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            },
+            {
+                "geom": "geom_00032",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            },
+            {
+                "geom": "geom_00033",
+                "type": "implicit",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "waist_yaw_link": [
+            {
+                "geom": "geom_00034",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "waist_yaw_link"
+            }
+        ],
+        "waist_roll_link": [
+            {
+                "geom": "geom_00035",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "waist_roll_link"
+            }
+        ],
+        "torso_link": [
+            {
+                "geom": "geom_00036",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "torso_link"
+            },
+            {
+                "geom": "geom_00037",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "torso_link"
+            },
+            {
+                "geom": "geom_00038",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "logo_link"
+            },
+            {
+                "geom": "geom_00039",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "logo_link"
+            },
+            {
+                "geom": "geom_00040",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "head_link"
+            },
+            {
+                "geom": "geom_00041",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "head_link"
+            },
+            {
+                "geom": "geom_00042",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "waist_support_link"
+            },
+            {
+                "geom": "geom_00043",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "waist_support_link"
+            }
+        ],
+        "left_shoulder_pitch_link": [
+            {
+                "geom": "geom_00044",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_shoulder_pitch_link"
+            },
+            {
+                "geom": "geom_00045",
+                "type": "cylinder",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "left_shoulder_roll_link": [
+            {
+                "geom": "geom_00046",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_shoulder_roll_link"
+            },
+            {
+                "geom": "geom_00047",
+                "type": "cylinder",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "left_shoulder_yaw_link": [
+            {
+                "geom": "geom_00048",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_shoulder_yaw_link"
+            },
+            {
+                "geom": "geom_00049",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_shoulder_yaw_link"
+            }
+        ],
+        "left_elbow_link": [
+            {
+                "geom": "geom_00050",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_elbow_link"
+            },
+            {
+                "geom": "geom_00051",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_elbow_link"
+            }
+        ],
+        "left_wrist_roll_link": [
+            {
+                "geom": "geom_00052",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_wrist_roll_link"
+            },
+            {
+                "geom": "geom_00053",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_wrist_roll_link"
+            }
+        ],
+        "left_wrist_pitch_link": [
+            {
+                "geom": "geom_00054",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_wrist_pitch_link"
+            },
+            {
+                "geom": "geom_00055",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_wrist_pitch_link"
+            }
+        ],
+        "left_wrist_yaw_link": [
+            {
+                "geom": "geom_00056",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_wrist_yaw_link"
+            },
+            {
+                "geom": "geom_00057",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_wrist_yaw_link"
+            },
+            {
+                "geom": "geom_00058",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_palm_link"
+            },
+            {
+                "geom": "geom_00059",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hand_palm_link"
+            }
+        ],
+        "left_hand_thumb_0_link": [
+            {
+                "geom": "geom_00060",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_thumb_0_link"
+            },
+            {
+                "geom": "geom_00061",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hand_thumb_0_link"
+            }
+        ],
+        "left_hand_thumb_1_link": [
+            {
+                "geom": "geom_00062",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_thumb_1_link"
+            },
+            {
+                "geom": "geom_00063",
+                "type": "box",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "left_hand_thumb_2_link": [
+            {
+                "geom": "geom_00064",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_thumb_2_link"
+            },
+            {
+                "geom": "geom_00065",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hand_thumb_2_link"
+            }
+        ],
+        "left_hand_middle_0_link": [
+            {
+                "geom": "geom_00066",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_middle_0_link"
+            },
+            {
+                "geom": "geom_00067",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hand_middle_0_link"
+            }
+        ],
+        "left_hand_middle_1_link": [
+            {
+                "geom": "geom_00068",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_middle_1_link"
+            },
+            {
+                "geom": "geom_00069",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hand_middle_1_link"
+            }
+        ],
+        "left_hand_index_0_link": [
+            {
+                "geom": "geom_00070",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_index_0_link"
+            },
+            {
+                "geom": "geom_00071",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hand_index_0_link"
+            }
+        ],
+        "left_hand_index_1_link": [
+            {
+                "geom": "geom_00072",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "left_hand_index_1_link"
+            },
+            {
+                "geom": "geom_00073",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "left_hand_index_1_link"
+            }
+        ],
+        "right_shoulder_pitch_link": [
+            {
+                "geom": "geom_00074",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_shoulder_pitch_link"
+            },
+            {
+                "geom": "geom_00075",
+                "type": "cylinder",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "right_shoulder_roll_link": [
+            {
+                "geom": "geom_00076",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_shoulder_roll_link"
+            },
+            {
+                "geom": "geom_00077",
+                "type": "cylinder",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "right_shoulder_yaw_link": [
+            {
+                "geom": "geom_00078",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_shoulder_yaw_link"
+            },
+            {
+                "geom": "geom_00079",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_shoulder_yaw_link"
+            }
+        ],
+        "right_elbow_link": [
+            {
+                "geom": "geom_00080",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_elbow_link"
+            },
+            {
+                "geom": "geom_00081",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_elbow_link"
+            }
+        ],
+        "right_wrist_roll_link": [
+            {
+                "geom": "geom_00082",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_wrist_roll_link"
+            },
+            {
+                "geom": "geom_00083",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_wrist_roll_link"
+            }
+        ],
+        "right_wrist_pitch_link": [
+            {
+                "geom": "geom_00084",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_wrist_pitch_link"
+            },
+            {
+                "geom": "geom_00085",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_wrist_pitch_link"
+            }
+        ],
+        "right_wrist_yaw_link": [
+            {
+                "geom": "geom_00086",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_wrist_yaw_link"
+            },
+            {
+                "geom": "geom_00087",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_wrist_yaw_link"
+            },
+            {
+                "geom": "geom_00088",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_palm_link"
+            },
+            {
+                "geom": "geom_00089",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hand_palm_link"
+            }
+        ],
+        "right_hand_thumb_0_link": [
+            {
+                "geom": "geom_00090",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_thumb_0_link"
+            },
+            {
+                "geom": "geom_00091",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hand_thumb_0_link"
+            }
+        ],
+        "right_hand_thumb_1_link": [
+            {
+                "geom": "geom_00092",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_thumb_1_link"
+            },
+            {
+                "geom": "geom_00093",
+                "type": "box",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": null
+            }
+        ],
+        "right_hand_thumb_2_link": [
+            {
+                "geom": "geom_00094",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_thumb_2_link"
+            },
+            {
+                "geom": "geom_00095",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hand_thumb_2_link"
+            }
+        ],
+        "right_hand_middle_0_link": [
+            {
+                "geom": "geom_00096",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_middle_0_link"
+            },
+            {
+                "geom": "geom_00097",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hand_middle_0_link"
+            }
+        ],
+        "right_hand_middle_1_link": [
+            {
+                "geom": "geom_00098",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_middle_1_link"
+            },
+            {
+                "geom": "geom_00099",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hand_middle_1_link"
+            }
+        ],
+        "right_hand_index_0_link": [
+            {
+                "geom": "geom_00100",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_index_0_link"
+            },
+            {
+                "geom": "geom_00101",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hand_index_0_link"
+            }
+        ],
+        "right_hand_index_1_link": [
+            {
+                "geom": "geom_00102",
+                "type": "mesh",
+                "group": "1",
+                "contype": "0",
+                "conaffinity": "0",
+                "mesh": "right_hand_index_1_link"
+            },
+            {
+                "geom": "geom_00103",
+                "type": "mesh",
+                "group": "None",
+                "contype": "None",
+                "conaffinity": "None",
+                "mesh": "right_hand_index_1_link"
+            }
+        ]
+    },
+    "collision_candidates": []
+}

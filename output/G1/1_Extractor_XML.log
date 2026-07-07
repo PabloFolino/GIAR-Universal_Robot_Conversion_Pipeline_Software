@@ -1,0 +1,22 @@
+[2026-07-06 07:41:32,397] [INFO] ================================================================================
+[2026-07-06 07:41:32,397] [INFO] STEP 1 - XML EXTRACTOR
+[2026-07-06 07:41:32,398] [INFO] ================================================================================
+[2026-07-06 07:41:32,398] [INFO] Robot: G1
+[2026-07-06 07:41:32,398] [INFO] Execution time: 2026-07-06 07:41:32.398031
+[2026-07-06 07:41:32,398] [INFO] XML: C:\Users\pfoli\Documents\Facultad\GIAR2026\UnitreeRL_GYM\Repositorio\unitree_rl_gym\GIAR\G1_importer\input\G1\g1_29dof_with_hand.xml
+[2026-07-06 07:41:32,399] [INFO] Missing meshes: 0
+[2026-07-06 07:41:32,400] [INFO] 
+[2026-07-06 07:41:32,400] [INFO] OPTIONAL XML SECTIONS
+[2026-07-06 07:41:32,400] [INFO] ---------------------
+[2026-07-06 07:41:32,400] [INFO] Tendons found: 0
+[2026-07-06 07:41:32,400] [INFO] Equalities found: 0
+[2026-07-06 07:41:32,400] [INFO] Contact rules found: 0
+[2026-07-06 07:41:32,400] [INFO] Bodies extracted: 44
+[2026-07-06 07:41:32,400] [INFO] Joints extracted: 43
+[2026-07-06 07:41:32,400] [INFO] Meshes extracted: 50
+[2026-07-06 07:41:32,400] [INFO] Mesh files found: 50
+[2026-07-06 07:41:32,400] [INFO] Geoms extracted: 103
+[2026-07-06 07:41:32,400] [INFO] Sites extracted: 2
+[2026-07-06 07:41:32,400] [INFO] Actuators extracted: 43
+[2026-07-06 07:41:32,400] [INFO] Sensors extracted: 4
+[2026-07-06 07:41:32,404] [INFO] Database saved successfully
